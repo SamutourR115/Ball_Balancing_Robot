@@ -10,6 +10,7 @@
 ![Arduino](https://img.shields.io/badge/MCU-Arduino%20Uno-00878F?logo=arduino&logoColor=white)
 ![PlatformIO](https://img.shields.io/badge/Build-PlatformIO-F5822A?logo=platformio&logoColor=white)
 ![Field](https://img.shields.io/badge/Field-Parallel%20Robotics-0A7EA4)
+![3D Design](https://img.shields.io/badge/3D%20Design-Complete-2EA44F)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-FFA500)
 
 *A six-servo Stewart platform that will keep a ball centred on its top plate. Every mechanical part is 3D-printed, and only screws are bought.*
@@ -36,7 +37,7 @@
 
 The robot is a **rotary Stewart platform**. Six SG90 servos tilt a plate through six rods, and a camera will measure the position of a ball so that a PID loop can keep it centred.
 
-The project covers the whole chain: mechanism design, inverse kinematics, fabrication, firmware and control. The mechanics are finished and verified in CAD. The firmware and the vision pipeline come next. See [Current Status](#current-status).
+The project covers the whole chain: mechanism design, inverse kinematics, fabrication, firmware and control. **The 3D design is complete**: every part is modelled, assembled and verified in CAD, and all print files are ready. The firmware and the vision pipeline come next. See [Current Status](#current-status).
 
 ### Learning objectives
 
@@ -84,6 +85,8 @@ The goal is to master every layer of a real robot myself, rather than assembling
 ---
 
 ## Current Status
+
+> **3D design complete.** All parts are modelled in Fusion 360, the assembly is verified over the whole workspace, and the STL files are ready to print.
 
 | Module | State | What it contains |
 |---|---|---|
@@ -160,7 +163,7 @@ Each milestone counts as done only when it has a passing test or a reproducible 
 
 ## AI Use
 
-I used Claude (Anthropic) as an engineering assistant on this project. It worked in Fusion 360 with me to redesign the linkage, run the kinematic study and the CAD verification, and draft the documentation. I set the requirements and constraints, reviewed each design decision and will validate the result on the printed prototype.
+As a computer science student learning mechanics, I used Claude (Anthropic) as an engineering assistant: it helped with the linkage design, the kinematic study, the CAD verification and the documentation. I set the requirements, reviewed every design decision and will validate the result on the printed prototype.
 
 ---
 
