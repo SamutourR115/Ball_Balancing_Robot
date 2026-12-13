@@ -1,8 +1,6 @@
 <div align="center">
 
-<!-- Add a render or photo here, then a GIF once the platform balances the ball:
 <img src="docs/images/robotpid_render.png" alt="Six-servo Stewart platform designed in Fusion 360" width="100%">
--->
 
 # Ball Balancing Robot: A 3D-Printed Stewart Platform
 
@@ -144,6 +142,8 @@ Each milestone counts as done only when it has a passing test or a reproducible 
 ```
 .
 ├── README.md                    # this file: project overview
+├── docs/
+│   └── images/                  # renders, then photos and GIFs
 ├── hardware/                    # mechanics and electronics
 │   ├── README.md
 │   └── cad/
