@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# PlatformIO / VS Code
+.pio/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# CAD backups
+*.FCBak
+*.f3d.bak
